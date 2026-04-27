@@ -1,0 +1,18 @@
+{
+  "appName": "Grab",
+  "search": { "placeholder": "ស្វែងរក" },
+  "home": {
+    "payment": "ការទូទាត់",
+    "addCard": "បន្ថែមកាត",
+    "voucher": "កាត",
+    "confirmed": "បានបញ្ជាក់",
+    "orderNow": "បញ្ជាទិញឥឡូវនេះ",
+    "seeAll": "ទាំងអស់ →",
+    "promotions": "ការផ្សព្វផ្សាយ"
+  },
+  "grabfood": "GrabFood",
+  "abaPay": "ABA PAY",
+  "grabPay": "GrabPay",
+  "taste": "រសជាតិនៃកាហ្វេ Arabica",
+  "continue": "បន្ត →"
+}

@@ -1,0 +1,18 @@
+{
+  "appName": "Grab",
+  "search": { "placeholder": "Search" },
+  "home": {
+    "payment": "Payment",
+    "addCard": "Add a card",
+    "voucher": "Voucher",
+    "confirmed": "Confirmed",
+    "orderNow": "Order Now",
+    "seeAll": "See all →",
+    "promotions": "Promotions"
+  },
+  "grabfood": "GrabFood",
+  "abaPay": "ABA PAY",
+  "grabPay": "GrabPay",
+  "taste": "Taste the boldness of Arabica coffee",
+  "continue": "Continue →"
+}
